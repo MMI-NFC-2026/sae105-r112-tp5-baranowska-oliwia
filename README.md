@@ -62,7 +62,7 @@ dialog#lightbox::backdrop {
 }
 ```
 
-# Code JS
+# Code JS 
 
 Pour montrer le dialogue, utiliser la méthode [showModal](https://developer.mozilla.org/en-US/docs/Web/API/HTMLDialogElement/showModal) et fait qu'un click sur lui le ferme ([close](https://developer.mozilla.org/en-US/docs/Web/API/HTMLDialogElement/close)).
 
