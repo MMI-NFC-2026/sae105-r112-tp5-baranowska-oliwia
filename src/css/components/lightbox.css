@@ -23,7 +23,7 @@ img[data-full-img] {
     transform: scale(1);
   }
 }
-/* Le fond derrière le dialogue : noir semi-transparent, qui apparaît en fondu */
+/* Le fond derrière le dialogue en noir semi-transparent qui apparaît en fondu */
 dialog#lightbox::backdrop {
   background-color: rgb(0 0 0 / 0.8);
   animation: fondu 3s;
@@ -32,4 +32,10 @@ dialog#lightbox::backdrop {
   from {
     opacity: 0;
   }
+}
+/* L'image en grand qui tient toujours dans l'écran */
+#lightbox img {
+  display: block;
+  max-width: 90vw;
+  max-height: 90vh;
 }
